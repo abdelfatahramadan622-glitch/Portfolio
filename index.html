@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Premium Hero Section</title>
+
+    <!-- Modern Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italianno&family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <!-- Interactive Ambient Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Glassmorphism Navigation Bar -->
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <a href="#" class="brand-logo">
+                <span class="dot"></span> Y·S 3D
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Nav Links -->
+            <div class="nav-links" id="navLinks">
+                <a href="#works" class="nav-item">WORKS</a>
+                <a href="#about" class="nav-item">ABOUT</a>
+                <a href="#contact" class="nav-item">CONTACT</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <!-- Grid Overlay Effect -->
+        <div class="grid-overlay"></div>
+
+        <!-- Main Interactive Name Container -->
+        <div class="name-container" id="nameContainer">
+            <!-- 3D Layered Title (Bolla) -->
+            <div class="title-wrapper">
+                <h1 class="layered-title" data-text="Yousef">Yousef</h1>
+            </div>
+
+            <!-- Styled Accent Subtitle (Fathy) -->
+            <div class="subtitle-wrapper">
+                <h2 class="styled-subtitle">Salah</h2>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span class="line"></span>
+            <p class="scroll-text">SCROLL INTO THE SPACE</p>
+            <span class="line"></span>
+        </div>
+    </section>
+
+
+    <!-- ==========================================================================
+     6. About Me Section (Professional & Dynamic)
+     ========================================================================== -->
+    <section id="about" class="about-section">
+        <!-- Grid Overlay for consistency -->
+        <div class="grid-overlay"></div>
+
+        <div class="about-container">
+
+            <!-- Image & Details Container (Right/Top on Mobile) -->
+            <div class="about-image-container">
+                <div class="about-frame-wrapper">
+                    <!-- Profile Image -->
+                    <img src="222.png" alt="Yousef Salah - Profile Picture" class="about-profile-img">
+
+                    <!-- Overlay Text on Image -->
+                    <div class="about-image-info">
+                        <p class="image-location">CAIRO | EGYPT</p>
+                        <p class="image-role">Graphic Designer</p>
+                    </div>
+
+                    <!-- Decorative Floating Detail -->
+                    <div class="about-frame-accent">
+                        <span>Yousef Salah</span>
+                    </div>
+
+                    <!-- Glow effect behind the image -->
+                    <div class="image-glow-behind"></div>
+                </div>
+            </div>
+
+            <!-- Text Content (Left/Bottom on Mobile) -->
+            <div class="about-text-content">
+                <div class="about-header">
+                    <p class="about-intro">I'm</p>
+                    <div class="about-name-group">
+                        <h1 class="layered-title about-name" data-text="YOUSEF">Yousef</h1>
+                        <h2 class="styled-subtitle about-surname">Salah</h2>
+                    </div>
+                </div>
+
+                <div class="about-body">
+                    <p class="about-bio-highlight">
+                        A graphic designer specializing in social media content that doesn't just grab attention —
+                        <span class="highlight-text-spark">it sparks engagement.</span>
+                    </p>
+
+                    <div class="about-details">
+                        <p>I believe successful social media design lies at the intersection of visual aesthetics and
+                            audience psychology. My focus is on blending design elements to align with brand strategy,
+                            ensuring your content speaks the language of today's digital world.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- ==========================================================================
+     7. Works / Portfolio Section (The Vault)
+     ========================================================================== -->
+<section id="works" class="works-section">
+    <div class="grid-overlay"></div>
+
+    <header class="works-header">
+        <span class="works-tag">(WORKS - 06 FOLDERS)</span>
+        <h2 class="works-title">The <span class="vault-serif">Vault</span></h2>
+        <span class="works-instruction">HOVER TO TILT · CLICK TO OPEN</span>
+    </header>
+
+    <div class="works-grid">
+
+        <!-- Card 01 -->
+        <a href="project 1/html.html" class="vault-card" data-tilt>
+            <div class="card-inner">
+                <div class="card-image-box">
+                    <img src="path/to/your/image1.jpg" alt="Pink Taxi Campaign Vol. 2">
+                    <div class="card-badge">
+                        <span class="folder-num">01</span>
+                        <span class="folder-text">FOLDER</span>
+                    </div>
+                    <div class="card-icon">↗</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-category">CINEMATIC · SOCIAL</span>
+                    <h3 class="card-heading">Pink Taxi Campaign<br>Vol. 2</h3>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 02 -->
+        <a href="project 2/html.html" class="vault-card" data-tilt>
+            <div class="card-inner">
+                <div class="card-image-box">
+                    <img src="path/to/your/image2.jpg" alt="Pink Taxi Campaign">
+                    <div class="card-badge">
+                        <span class="folder-num">02</span>
+                        <span class="folder-text">FOLDER</span>
+                    </div>
+                    <div class="card-icon">↗</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-category">CINEMATIC · SOCIAL</span>
+                    <h3 class="card-heading">Pink Taxi Campaign</h3>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 03 -->
+        <a href="project 3/html.html" class="vault-card" data-tilt>
+            <div class="card-inner">
+                <div class="card-image-box">
+                    <img src="path/to/your/image3.jpg" alt="Unseen Campaign">
+                    <div class="card-badge">
+                        <span class="folder-num">03</span>
+                        <span class="folder-text">FOLDER</span>
+                    </div>
+                    <div class="card-icon">↗</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-category">INTERIORS · SOCIAL</span>
+                    <h3 class="card-heading">Unseen Campaign</h3>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 04 -->
+        <a href="project 4/html.html" class="vault-card" data-tilt>
+            <div class="card-inner">
+                <div class="card-image-box">
+                    <img src="path/to/your/image4.jpg" alt="Project 04">
+                    <div class="card-badge">
+                        <span class="folder-num">04</span>
+                        <span class="folder-text">FOLDER</span>
+                    </div>
+                    <div class="card-icon">↗</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-category">BRANDING · DESIGN</span>
+                    <h3 class="card-heading">Project Title 04</h3>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 05 -->
+        <a href="project 5/html.html" class="vault-card" data-tilt>
+            <div class="card-inner">
+                <div class="card-image-box">
+                    <img src="path/to/your/image5.jpg" alt="Project 05">
+                    <div class="card-badge">
+                        <span class="folder-num">05</span>
+                        <span class="folder-text">FOLDER</span>
+                    </div>
+                    <div class="card-icon">↗</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-category">SOCIAL · CAMPAIGN</span>
+                    <h3 class="card-heading">Project Title 05</h3>
+                </div>
+            </div>
+        </a>
+
+        <!-- Card 06 -->
+        <a href="project 6/html.html" class="vault-card" data-tilt>
+            <div class="card-inner">
+                <div class="card-image-box">
+                    <img src="path/to/your/image6.jpg" alt="Project 06">
+                    <div class="card-badge">
+                        <span class="folder-num">06</span>
+                        <span class="folder-text">FOLDER</span>
+                    </div>
+                    <div class="card-icon">↗</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-category">VISUAL IDENTITY</span>
+                    <h3 class="card-heading">Project Title 06</h3>
+                </div>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+    <!-- ==========================================================================
+     Marquee / Scrolling Services Banner
+     ========================================================================== -->
+    <section class="marquee-section">
+        <div class="marquee-container">
+            <!-- المجموعة الأولى -->
+            <div class="marquee-content">
+                <span class="marquee-item">Identity</span>
+                <span class="marquee-dot">•</span>
+                <span class="marquee-item">Social</span>
+                <span class="marquee-dot">•</span>
+                <span class="marquee-item">Campaigns</span>
+                <span class="marquee-dot">•</span>
+            </div>
+
+            <!-- المجموعة الثانية (مكررة لضمان الاستمرارية) -->
+            <div class="marquee-content" aria-hidden="true">
+                <span class="marquee-item">Identity</span>
+                <span class="marquee-dot">•</span>
+                <span class="marquee-item">Social</span>
+                <span class="marquee-dot">•</span>
+                <span class="marquee-item">Campaigns</span>
+                <span class="marquee-dot">•</span>
+            </div>
+
+            <!-- المجموعة الثالثة (لضمان تغطية الشاشات العريضة جداً) -->
+            <div class="marquee-content" aria-hidden="true">
+                <span class="marquee-item">Identity</span>
+                <span class="marquee-dot">•</span>
+                <span class="marquee-item">Social</span>
+                <span class="marquee-dot">•</span>
+                <span class="marquee-item">Campaigns</span>
+                <span class="marquee-dot">•</span>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- ==========================================================================
+     Services / What I Build Section
+     ========================================================================== -->
+    <section class="services-section">
+        <div class="services-container">
+
+            <!-- Section Header -->
+            <h2 class="services-title">What I <span>build</span></h2>
+
+            <!-- Cards List -->
+            <div class="services-list">
+
+                <!-- Card 01 -->
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-left">
+                        <span class="service-num">01</span>
+                        <h3 class="service-name">Social Design</h3>
+                    </div>
+                    <div class="service-tags">
+                        <span>CAROUSELS</span>
+                        <span class="dot">•</span>
+                        <span>STORIES</span>
+                        <span class="dot">•</span>
+                        <span>CAMPAIGN SETS</span>
+                    </div>
+                </div>
+
+                <!-- Card 02 -->
+                <div class="service-card">
+                    <div class="service-card-glow"></div>
+                    <div class="service-left">
+                        <span class="service-num">02</span>
+                        <h3 class="service-name">Static Identity</h3>
+                    </div>
+                    <div class="service-tags">
+                        <span>FLYERS</span>
+                        <span class="dot">•</span>
+                        <span>POSTERS</span>
+                        <span class="dot">•</span>
+                        <span>MERCH</span>
+                        <span class="dot">•</span>
+                        <span>BRAND KITS</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- ==========================================================================
+     Contact / Let's Create Section
+     ========================================================================== -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+
+            <!-- Section Header -->
+            <div class="contact-header">
+                <span class="contact-subtitle">(GET IN TOUCH)</span>
+                <h2 class="contact-title">Let's <span>Create</span></h2>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="contact-cards-grid">
+
+                <!-- Card 01: Email -->
+                <a href="mailto:bollafathy0@gmail.com" class="contact-card">
+                    <div class="contact-card-glow"></div>
+                    <div class="contact-card-top">
+                        <span class="card-num">01</span>
+                        <span class="card-dot">•</span>
+                        <span class="card-label">EMAIL</span>
+                    </div>
+                    <div class="contact-card-body">
+                        <h3 class="card-action">Drop a line</h3>
+                        <p class="card-detail">bollafathy0@gmail.com</p>
+                    </div>
+                    <div class="contact-card-footer">
+                        <span class="open-btn">OPEN <i class="arrow">↗</i></span>
+                    </div>
+                </a>
+
+                <!-- Card 02: WhatsApp (Direct Chat) -->
+                <a href="https://wa.me/201025429024?text=Hello%20Yousef,%20I%20would%20like%20to%20discuss%20a%20project."
+                    target="_blank" rel="noopener noreferrer" class="contact-card featured-card">
+                    <div class="contact-card-glow"></div>
+                    <div class="contact-card-top">
+                        <span class="card-num">02</span>
+                        <span class="card-dot">•</span>
+                        <span class="card-label">WHATSAPP</span>
+                    </div>
+                    <div class="contact-card-body">
+                        <h3 class="card-action">Chat now</h3>
+                        <p class="card-detail">Fastest reply · within hours</p>
+                    </div>
+                    <div class="contact-card-footer">
+                        <span class="open-btn">OPEN <i class="arrow">↗</i></span>
+                    </div>
+                </a>
+
+                <!-- Card 03: Direct Phone Call -->
+                <a href="tel:+201025429024" class="contact-card">
+                    <div class="contact-card-glow"></div>
+                    <div class="contact-card-top">
+                        <span class="card-num">03</span>
+                        <span class="card-dot">•</span>
+                        <span class="card-label">PHONE</span>
+                    </div>
+                    <div class="contact-card-body">
+                        <h3 class="card-action">Direct line</h3>
+                        <p class="card-detail">+20 102 542 9024</p>
+                    </div>
+                    <div class="contact-card-footer">
+                        <span class="open-btn">OPEN <i class="arrow">↗</i></span>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- ==========================================================================
+     Site Footer Section
+     ========================================================================== -->
+    <footer class="site-footer">
+        <div class="footer-container">
+
+            <!-- Left Side: Copyright Notice -->
+            <p class="copyright-text">
+                &copy; 2026 YOUSEF SALAH <span class="dot">•</span> 3D EDITION
+            </p>
+
+            <!-- Right Side: Back to Top Link / Extra Info (Optional) -->
+            <a href="#about" class="back-to-top">
+                BACK TO TOP <span class="arrow">↑</span>
+            </a>
+
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- JavaScript File -->
+    <script src="js.js"></script>
+</body>
+
+</html>
