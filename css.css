@@ -858,8 +858,7 @@ body {
    ========================================================================== */
 .marquee-section {
     width: 100%;
-    padding: 40px 0;
-    /* لون خلفية داكن ملائم للتصميم */
+    padding: 20px 0; /* تم تقليل الـ Padding من 40px إلى 20px */
     overflow: hidden;
     position: relative;
     display: flex;
@@ -868,13 +867,13 @@ body {
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* تأثير التلاشي عند أطراف الشاشة ليعطي لمسة سينمائية */
+/* تأثير التلاشي عند أطراف الشاشة */
 .marquee-section::before,
 .marquee-section::after {
     content: '';
     position: absolute;
     top: 0;
-    width: 150px;
+    width: 100px; /* تم تقليله من 150px ليناسب الارتفاع الأصغر */
     height: 100%;
     z-index: 2;
     pointer-events: none;
@@ -902,13 +901,13 @@ body {
     display: flex;
     align-items: center;
     flex-shrink: 0;
-    gap: 40px;
-    padding-right: 40px;
+    gap: 24px; /* تم تقليل المسافة بين العناصر من 40px إلى 24px */
+    padding-right: 24px;
     animation: marquee-scroll 25s linear infinite;
     will-change: transform;
 }
 
-/* إيقاف الحركة مؤقتاً عند وضع الماوس على الشريط */
+/* إيقاف الحركة مؤقتاً عند وضع الماوس */
 .marquee-container:hover .marquee-content {
     animation-play-state: paused;
 }
@@ -916,239 +915,152 @@ body {
 /* تنسيق النصوص */
 .marquee-item {
     font-family: 'Playfair Display', 'Georgia', serif;
-    /* خط Serif مماثل للصورة */
     font-style: italic;
-    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-size: clamp(1.4rem, 2.8vw, 2.4rem); /* خط أصغر ومدمج */
     font-weight: 400;
     color: #ffffff;
     opacity: 0.18;
-    /* لون خافت وخفيف افتراضياً */
     cursor: pointer;
     white-space: nowrap;
     transition: opacity 0.4s ease, color 0.4s ease, transform 0.4s ease, text-shadow 0.4s ease;
 }
 
-/* تأثير الإضاءة والقتامة عند وضع الماوس على الكلمة */
+/* تأثير الـ Hover */
 .marquee-item:hover {
     opacity: 1;
-    /* إضاءة ساطعة عند الـ Hover */
     color: #3fe0ad;
-    /* استخدام نفس لون Accent الخاص بموقعك أو أتركه #ffffff */
     transform: translateY(-2px);
-    text-shadow: 0 0 20px rgba(63, 224, 173, 0.4);
+    text-shadow: 0 0 15px rgba(63, 224, 173, 0.4);
 }
 
 /* النقاط الفاصلة بين الكلمات */
 .marquee-dot {
-    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-size: clamp(1.2rem, 2.5vw, 2rem); /* تم تصغير حجم النقطة ليناسب الخط */
     color: #ffffff;
     opacity: 0.15;
     white-space: nowrap;
 }
 
-/* Keyframes لحركة التمرير المستمرة */
+/* Keyframes لحركة التمرير */
 @keyframes marquee-scroll {
     from {
         transform: translateX(0%);
     }
-
     to {
         transform: translateX(-100%);
     }
 }
 
-/* التجاوب مع الشاشات الصغيرة */
+/* التجاوب مع الشاشات الصغيرة (الموبايل) */
 @media (max-width: 768px) {
     .marquee-section {
-        padding: 25px 0;
+        padding: 12px 0; /* padding أقل للشاشات الصغيرة */
     }
 
     .marquee-content {
-        gap: 25px;
-        padding-right: 25px;
+        gap: 16px;
+        padding-right: 16px;
         animation-duration: 18s;
-        /* حركة أسرع قليلاً للموبايل */
     }
 }
 
 
 
-
 /* ==========================================================================
-   Services Section (What I build)
+   Client & Company Section (Single PNG Banner)
    ========================================================================== */
 .services-section {
     position: relative;
-    padding: 90px 20px;
+    width: 100%;
+    padding: 80px 5%;
     background-color: #080c0c;
     overflow: hidden;
 }
 
 .services-container {
+    position: relative;
+    z-index: 2;
     max-width: 1100px;
     margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
 }
 
-/* Header Styling */
+/* Header centered */
+.services-header-center {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
 .services-title {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
     color: #ffffff;
-    font-weight: 400;
-    margin-bottom: 10px;
     letter-spacing: -0.5px;
+    margin-bottom: 8px;
 }
 
 .services-title span {
+    color: #3fe0ad; /* لون Accent المستخدَم في موقعك */
     font-style: italic;
-    font-weight: 300;
-    opacity: 0.9;
+    font-family: 'Playfair Display', serif;
 }
 
-/* Services List Container */
-.services-list {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-/* Service Card Styles */
-.service-card {
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 35px 45px;
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 20px;
-    cursor: pointer;
-    overflow: hidden;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
-        border-color 0.4s ease,
-        box-shadow 0.4s ease,
-        background-color 0.4s ease;
-}
-
-/* Ambient Radial Glow on Hover */
-.service-card-glow {
-    position: absolute;
-    top: 50%;
-    left: 20%;
-    transform: translate(-50%, -50%);
-    width: 300px;
-    height: 300px;
-    background: radial-gradient(circle, rgba(63, 224, 173, 0.12) 0%, transparent 70%);
-    opacity: 0;
-    transition: opacity 0.5s ease;
-    pointer-events: none;
-    z-index: 0;
-}
-
-/* Left Group (Number + Name) */
-.service-left {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    z-index: 1;
-}
-
-.service-num {
-    font-family: var(--font-mono, monospace);
-    font-size: 14px;
-    color: var(--accent-teal, #3fe0ad);
-    font-weight: 600;
-    letter-spacing: 1px;
-    transition: transform 0.4s ease, text-shadow 0.4s ease;
-}
-
-.service-name {
-    font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-    color: #ffffff;
-    font-weight: 400;
-    transition: transform 0.4s ease, color 0.4s ease;
-}
-
-/* Right Group (Sub-services Tags) */
-.service-tags {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-family: var(--font-sans, sans-serif);
-    font-size: 11px;
-    letter-spacing: 2.5px;
-    color: rgba(255, 255, 255, 0.35);
-    font-weight: 600;
+.services-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.4);
     text-transform: uppercase;
-    z-index: 1;
-    transition: color 0.4s ease, transform 0.4s ease;
 }
 
-.service-tags .dot {
-    font-size: 8px;
-    opacity: 0.5;
+/* Main Banner Wrapper */
+.clients-banner-wrapper {
+    position: relative;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 40px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
 }
 
-/* ==========================================================================
-   Hover Effects (إفكت التفاعل عند الوقوف على 01 و 02)
-   ========================================================================== */
-.service-card:hover {
-    transform: translateY(-4px) scale(1.005);
-    background-color: rgba(255, 255, 255, 0.035);
-    border-color: rgba(63, 224, 173, 0.4);
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5),
-        0 0 20px rgba(63, 224, 173, 0.1);
+
+
+/* Combined Logos PNG Image */
+.clients-banner-img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    /* لجعل اللوجوهات بلون متناسق خفيف افتراضياً، وتظهر بألوانها عند الـ Hover */
+    filter: brightness(0.95) opacity(0.85);
+    transition: filter 0.4s ease, transform 0.4s ease;
 }
 
-.service-card:hover .service-card-glow {
-    opacity: 1;
+/* Hover Effects on Container */
+.clients-banner-wrapper:hover {
+    border-color: rgba(63, 224, 173, 0.3);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
-.service-card:hover .service-num {
-    transform: translateX(4px) scale(1.1);
-    text-shadow: 0 0 10px rgba(63, 224, 173, 0.6);
+
+
+.clients-banner-wrapper:hover .clients-banner-img {
+    filter: brightness(1) opacity(1);
+    transform: scale(1.01);
 }
 
-.service-card:hover .service-name {
-    transform: translateX(6px);
-    color: #ffffff;
-}
-
-.service-card:hover .service-tags {
-    color: rgba(255, 255, 255, 0.75);
-    transform: translateX(-4px);
-}
-
-/* ==========================================================================
-   Responsive Adjustments (الشاشات الصغيرة والموبايل)
-   ========================================================================== */
-@media (max-width: 868px) {
-    .service-card {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-        padding: 30px 25px;
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .services-section {
+        padding: 50px 4%;
     }
 
-    .service-left {
-        gap: 20px;
-    }
-
-    .service-tags {
-        flex-wrap: wrap;
-        gap: 8px;
-        font-size: 10px;
-        letter-spacing: 1.5px;
-    }
-
-    .service-card:hover .service-tags {
-        transform: none;
+    .clients-banner-wrapper {
+        padding: 25px 15px;
+        border-radius: 12px;
     }
 }
 

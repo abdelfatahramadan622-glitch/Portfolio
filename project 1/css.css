@@ -138,127 +138,220 @@ body.project-page-body {
 
 
 /* ==========================================================================
-   Media Showcase Section Styles (Overlay & Shadow Enhanced)
+   Media Showcase Section Grid Layout (6-Column Base)
    ========================================================================== */
 .media-showcase-section {
     width: 100%;
-    max-width: 1200px;
-    margin: 60px auto 100px auto;
+    padding: 60px 5%;
 }
 
-/* Grid Layout (3 Columns for Vertical Media 9:16) */
-.media-grid {
+.media-grid-custom {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.media-item-card {
-    width: 100%;
+/* --------------------------------------------------------------------------
+   Grid Column Spans & Heights
+   -------------------------------------------------------------------------- */
+/* Full Width Cards (1 Column Row) */
+.media-item-card.full-width {
+    grid-column: span 6;
 }
 
-/* Aspect Ratio Frame & Card Container */
+.media-item-card.full-width .media-wrapper {
+    height: 480px;
+}
+
+/* Two Column Cards (2 Cards Row) */
+.media-item-card.two-cols {
+    grid-column: span 3;
+}
+
+.media-item-card.two-cols .media-wrapper {
+    height: 500px;
+}
+
+/* Three Column Cards (3 Cards Row) */
+.media-item-card.three-cols {
+    grid-column: span 2;
+}
+
+/* Default Media Wrapper Height for Three Column Cards */
 .media-wrapper {
     position: relative;
     width: 100%;
-    height: 450px;
-    aspect-ratio: 9 / 16;
-    border-radius: 20px;
+    height: 520px;
     overflow: hidden;
-    background-color: #0d0d0d;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    transition: border-color 0.4s ease, transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
 }
 
-.media-wrapper img,
-.media-wrapper video {
+/* --------------------------------------------------------------------------
+   Card Container & Media Styling
+   -------------------------------------------------------------------------- */
+.media-item-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #121818;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.media-item-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(63, 224, 173, 0.4);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.media-wrapper img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
     transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
-/* Bottom Dark Gradient Shadow for Contrast */
-.media-shadow-overlay {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 55%;
-    /* تغطية الجزء السفلي بتدرج أسود ناعم */
-    background: linear-gradient(to top,
-            rgba(0, 0, 0, 0.92) 0%,
-            rgba(0, 0, 0, 0.5) 50%,
-            rgba(0, 0, 0, 0) 100%);
-    pointer-events: none;
-    z-index: 1;
-}
-
-/* Absolute Positioning for Overlay Text */
-.media-meta {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    right: 20px;
-    z-index: 2;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    pointer-events: none;
-}
-
-.media-num {
-    font-family: var(--font-mono, monospace);
-    font-size: 11px;
-    color: var(--accent-orange, #ff4d29);
-    /* تم استخدام لون التاج ليطابق الهيدر */
-    letter-spacing: 1.5px;
-    font-weight: 700;
-}
-
-.media-title {
-    font-size: 19px;
-    font-weight: 600;
-    color: #ffffff;
-    line-height: 1.25;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
-}
-
-/* Micro Interactivity & Glow Effects */
-.media-wrapper:hover {
-    border-color: rgba(255, 255, 255, 0.25);
-    transform: translateY(-6px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7), 0 0 20px rgba(255, 77, 41, 0.12);
-}
-
-.media-wrapper:hover img,
-.media-wrapper:hover video {
+.media-item-card:hover .media-wrapper img {
     transform: scale(1.05);
 }
 
-/* Responsive Grid Adjustments */
-@media (max-width: 900px) {
-    .media-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-    }
+/* Gradient Overlay */
+.media-shadow-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(8, 12, 12, 0.95) 0%, rgba(8, 12, 12, 0.2) 50%, transparent 100%);
+    pointer-events: none;
 }
 
-@media (max-width: 600px) {
-    .media-grid {
+/* Text Content Overlay */
+.media-meta {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.media-num {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #3fe0ad;
+    background: rgba(63, 224, 173, 0.1);
+    border: 1px solid rgba(63, 224, 173, 0.3);
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.media-title {
+    font-size: 1.3rem;
+    color: #ffffff;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* ==========================================================================
+   Popup (Lightbox) Styling
+   ========================================================================== */
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background-color: rgba(5, 8, 8, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.lightbox-modal.active {
+    display: flex;
+    opacity: 1;
+}
+
+.lightbox-content-wrapper {
+    position: relative;
+    max-width: 90%;
+    max-height: 85vh;
+    text-align: center;
+    overflow: hidden;
+    mix-blend-mode: normal !important;
+    filter: none !important;
+}
+
+.lightbox-img {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 12px;
+    object-fit: contain;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+    cursor: zoom-in;
+    transition: transform 0.3s ease-out;
+    filter: none !important;
+    mix-blend-mode: normal !important;
+    opacity: 1 !important;
+    isolation: isolate;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.lightbox-img.zoomed {
+    cursor: grab;
+    will-change: transform;
+}
+
+.lightbox-img.zoomed:active {
+    cursor: grabbing;
+}
+
+.lightbox-caption {
+    margin-top: 15px;
+    color: #ffffff;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    z-index: 10000;
+}
+
+.lightbox-close:hover {
+    color: #3fe0ad;
+}
+
+/* ==========================================================================
+   Mobile Responsive Setup
+   ========================================================================== */
+@media (max-width: 768px) {
+    .media-grid-custom {
         grid-template-columns: 1fr;
-        gap: 24px;
     }
 
-    .media-meta {
-        bottom: 16px;
-        left: 16px;
-        right: 16px;
+    .media-item-card.full-width,
+    .media-item-card.two-cols,
+    .media-item-card.three-cols {
+        grid-column: span 1;
     }
 
-    .media-title {
-        font-size: 17px;
+    .media-wrapper,
+    .media-item-card.full-width .media-wrapper,
+    .media-item-card.two-cols .media-wrapper {
+        height: 500px;
     }
 }
 

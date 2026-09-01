@@ -49,113 +49,106 @@
 
 
 
-    <!-- ==========================================================================
-     Media Showcase Section (Overlay Text + Gradient Shadow)
+<!-- ==========================================================================
+     Media Showcase Section (2 Full Width -> 2 Cards -> 3 Cards Grid)
      ========================================================================== -->
-    <section class="media-showcase-section">
-        <div class="media-grid">
+<section class="media-showcase-section">
+    <div class="media-grid-custom">
 
-            <!-- Card 01 -->
-            <div class="media-item-card">
-                <div class="media-wrapper">
-                    <img src="path/to/night-out.jpg" alt="Night Out" loading="lazy">
-
-                    <!-- Bottom Shadow Overlay -->
-                    <div class="media-shadow-overlay"></div>
-
-                    <!-- Text Overlay Content -->
-                    <div class="media-meta">
-                        <span class="media-num">01</span>
-                        <h3 class="media-title">Night Out</h3>
-                    </div>
+        <!-- Row 1: Card 01 (Full Width) -->
+        <div class="media-item-card full-width" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="321.jpg" alt="Night Out" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">01</span>
+                    <h3 class="media-title">Night Out</h3>
                 </div>
             </div>
-
-            <!-- Card 02 -->
-            <div class="media-item-card">
-                <div class="media-wrapper">
-                    <img src="path/to/dark-road.jpg" alt="Dark Road, Safe Ride" loading="lazy">
-
-                    <!-- Bottom Shadow Overlay -->
-                    <div class="media-shadow-overlay"></div>
-
-                    <!-- Text Overlay Content -->
-                    <div class="media-meta">
-                        <span class="media-num">02</span>
-                        <h3 class="media-title">Dark Road, Safe Ride</h3>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Card 03 -->
-            <div class="media-item-card">
-                <div class="media-wrapper">
-                    <img src="path/to/pink-bus.jpg" alt="Pink Bus · Beach Trip" loading="lazy">
-
-                    <!-- Bottom Shadow Overlay -->
-                    <div class="media-shadow-overlay"></div>
-
-                    <!-- Text Overlay Content -->
-                    <div class="media-meta">
-                        <span class="media-num">03</span>
-                        <h3 class="media-title">Pink Bus · Beach Trip</h3>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- Card 04 -->
-            <div class="media-item-card">
-                <div class="media-wrapper">
-                    <img src="path/to/pink-bus.jpg" alt="Pink Bus · Beach Trip" loading="lazy">
-
-                    <!-- Bottom Shadow Overlay -->
-                    <div class="media-shadow-overlay"></div>
-
-                    <!-- Text Overlay Content -->
-                    <div class="media-meta">
-                        <span class="media-num">04</span>
-                        <h3 class="media-title">Pink Bus · Beach Trip</h3>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- Card 05 -->
-            <div class="media-item-card">
-                <div class="media-wrapper">
-                    <img src="path/to/pink-bus.jpg" alt="Pink Bus · Beach Trip" loading="lazy">
-
-                    <!-- Bottom Shadow Overlay -->
-                    <div class="media-shadow-overlay"></div>
-
-                    <!-- Text Overlay Content -->
-                    <div class="media-meta">
-                        <span class="media-num">05</span>
-                        <h3 class="media-title">Pink Bus · Beach Trip</h3>
-                    </div>
-                </div>
-            </div>
-
-
-            <!-- Card 06 -->
-            <div class="media-item-card">
-                <div class="media-wrapper">
-                    <img src="path/to/pink-bus.jpg" alt="Pink Bus · Beach Trip" loading="lazy">
-
-                    <!-- Bottom Shadow Overlay -->
-                    <div class="media-shadow-overlay"></div>
-
-                    <!-- Text Overlay Content -->
-                    <div class="media-meta">
-                        <span class="media-num">06</span>
-                        <h3 class="media-title">Pink Bus · Beach Trip</h3>
-                    </div>
-                </div>
-            </div>
-
         </div>
-    </section>
+
+        <!-- Row 2: Card 02 (Full Width) -->
+        <div class="media-item-card full-width" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="444.jpg" alt="Dark Road, Safe Ride" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">02</span>
+                    <h3 class="media-title">Dark Road, Safe Ride</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 3: 2 Cards Row (6 Columns Sub-grid System) -->
+        <div class="media-item-card two-cols" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="path/to/image3.jpg" alt="Mid Row Left" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">03</span>
+                    <h3 class="media-title">Featured Spot 01</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="media-item-card two-cols" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="path/to/image4.jpg" alt="Mid Row Right" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">04</span>
+                    <h3 class="media-title">Featured Spot 02</h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 4: 3 Cards Row -->
+        <div class="media-item-card three-cols" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="222.jpg" alt="Pink Bus · Beach Trip 1" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">05</span>
+                    <h3 class="media-title">Pink Bus · Beach Trip</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="media-item-card three-cols" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="path/to/pink-bus.jpg" alt="Pink Bus · Beach Trip 2" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">06</span>
+                    <h3 class="media-title">Pink Bus · Beach Trip</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="media-item-card three-cols" onclick="openLightbox(this)">
+            <div class="media-wrapper">
+                <img src="path/to/pink-bus.jpg" alt="Pink Bus · Beach Trip 3" loading="lazy">
+                <div class="media-shadow-overlay"></div>
+                <div class="media-meta">
+                    <span class="media-num">07</span>
+                    <h3 class="media-title">Pink Bus · Beach Trip</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- ==========================================================================
+     Lightbox Popup Modal
+     ========================================================================== -->
+    <div id="mediaLightbox" class="lightbox-modal" onclick="closeLightbox(event)">
+        <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <img id="lightboxImg" class="lightbox-img" src="" alt="Enlarged View" onclick="toggleZoom(event)">
+            <div id="lightboxCaption" class="lightbox-caption"></div>
+        </div>
+    </div>
 
 
     <!-- ==========================================================================
@@ -170,6 +163,73 @@
     </footer>
 
 
+
+    <script>
+        function openLightbox(cardElement) {
+            const img = cardElement.querySelector('img');
+            const title = cardElement.querySelector('.media-title').innerText;
+            const num = cardElement.querySelector('.media-num').innerText;
+
+            const lightbox = document.getElementById('mediaLightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightboxCaption.innerHTML = `<span style="color: #3fe0ad; margin-right: 8px;">${num}</span> ${title}`;
+
+            resetZoom();
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox(event) {
+            if (event.target.id === 'mediaLightbox' || event.target.classList.contains('lightbox-close')) {
+                const lightbox = document.getElementById('mediaLightbox');
+                lightbox.classList.remove('active');
+                document.body.style.overflow = 'auto';
+                resetZoom();
+            }
+        }
+
+        function toggleZoom(event) {
+            event.stopPropagation();
+            const img = document.getElementById('lightboxImg');
+
+            if (img.classList.contains('zoomed')) {
+                resetZoom();
+            } else {
+                img.classList.add('zoomed');
+                updatePanPosition(event);
+            }
+        }
+
+        // متابعة حركة الماوس وتحريك الصورة أثناء الـ Zoom
+        document.getElementById('lightboxImg').addEventListener('mousemove', function (e) {
+            if (this.classList.contains('zoomed')) {
+                updatePanPosition(e);
+            }
+        });
+
+        function updatePanPosition(e) {
+            const img = document.getElementById('lightboxImg');
+            const rect = img.getBoundingClientRect();
+
+            // حساب موقع الماوس بالنسبة للصورة (كنسبة مئوية)
+            const xPercent = ((e.clientX - rect.left) / rect.width) * 100;
+            const yPercent = ((e.clientY - rect.top) / rect.height) * 100;
+
+            img.style.transformOrigin = `${xPercent}% ${yPercent}%`;
+            img.style.transform = 'scale(2)'; // مقدار التكبير (يمكن تعديل الرقم حسب الحاجة)
+        }
+
+        function resetZoom() {
+            const img = document.getElementById('lightboxImg');
+            img.classList.remove('zoomed');
+            img.style.transform = 'scale(1)';
+            img.style.transformOrigin = 'center center';
+        }
+    </script>
 
 </body>
 
